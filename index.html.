@@ -229,4 +229,18 @@ class="price">Ціна: ___ грн</div>
       </div>
 
     </div>
+  </section><section class="contacts" id="contacts">
+    <h2>Замовлення та контакти</h2>
+    <p>Обирайте свої улюблені шкарпетки та пишіть нам</p>
+
+    <a href="https://t.me/" class="button">
+      Замовити в Telegram
+    </a>
   </section>
+
+  <footer>
+    © 2026 SOCKS. Усі права захищені.
+  </footer>
+
+</body>
+</html>
