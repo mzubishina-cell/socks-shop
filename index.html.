@@ -1,247 +1,309 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SOCKS — магазин шкарпеток</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOCKS | Магазин шкарпеток</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style> * { box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #faf9f6;
-      color: #242424;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: #faf9f6;
+  color: #292929;
+}
 
-    header {
-      padding: 25px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #e8e5df;
-    }
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
 
-    .logo {
-      font-size: 28px;
-      font-weight: bold;
-      letter-spacing: 5px;
-    }
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 6px;
+}
 
-    nav a {
-      color: #242424;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
-    }
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin-left: 20px;
+  font-size: 14px;
+}
 
-    .hero {
-      text-align: center;
-      padding: 75px 20px;
-      background: #eee9e0;
-    }
+.hero {
+  padding: 85px 20px;
+  text-align: center;
+  background: #eee9df;
+}
 
-    .hero h1 {
-      font-size: 42px;
-      margin-bottom: 15px;
-      letter-spacing: 2px;
-    }
+.hero h1 {
+  font-size: 52px;
+  letter-spacing: 8px;
+  margin-bottom: 18px;
+}
 
-    .hero p {
-      color: #666;
-      font-size: 17px;
-      margin-bottom: 30px;
-    }
+.hero p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
 
-    .button {
-      display: inline-block;
-      background: #242424;
-      color: white;
-      padding: 14px 28px;
-      text-decoration: none;
-      border-radius: 3px;
-      font-size: 14px;
-    }
+.btn {
+  display: inline-block;
+  background: #292929;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 3px;
+  font-size: 14px;
+}
 
-    .catalog {
-      padding: 60px 6%;
-    }
+.catalog {
+  padding: 65px 7%;
+}
 
-    .catalog h2 {
-      text-align: center;
-      font-size: 28px;
-      margin-bottom: 40px;
-    }
+.catalog h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
 
-    .products {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-    }
+.subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 40px;
+}
 
-    .product {
-      background: white;
-      padding: 15px;
-      border: 1px solid #eee;
-    }
+.category-title {
+  font-size: 23px;
+  margin: 35px 0 20px;
+}
 
-    .photo {
-      height: 250px;
-      background: #f0ede7;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #999;
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
 
-    .product h3 {
-      font-size: 17px;
-      margin-bottom: 10px;
-    }
+.product {
+  background: white;
+  padding: 15px;
+  border: 1px solid #eee;
+}
 
-    .product p {
-      color: #777;
-      font-size: 14px;
-      line-height: 1.6;
-      margin-bottom: 15px;
-    }
+.photo {
+  height: 250px;
+  background: #f0ede7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  margin-bottom: 18px;
+  text-align: center;
+}
 
-    .price {
-      font-weight: bold;
-      margin-bottom: 15px;
-    }
+.product h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
 
-    .contacts {
-      text-align: center;
-      padding: 55px 20px;
-      background: #eee9e0;
-    }
+.product p {
+  color: #777;
+  line-height: 1.7;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
 
-    .contacts h2 {
-      margin-bottom: 15px;
-    }
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
 
-    .contacts p {
-      margin-bottom: 25px;
-      color: #666;
-    }
+.product .btn {
+  width: 100%;
+  text-align: center;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      font-size: 13px;
-      color: #888;
-    }
+.contacts {
+  background: #eee9df;
+  padding: 65px 20px;
+  text-align: center;
+}
 
-    @media (max-width: 700px) {
-      header {
-        flex-direction: column;
-        gap: 20px;
-      }
+.contacts h2 {
+  font-size: 29px;
+  margin-bottom: 15px;
+}
 
-      nav a {
-        margin: 0 8px;
-      }
+.contacts p {
+  color: #666;
+  margin-bottom: 25px;
+}
 
-      .hero h1 {
-        font-size: 32px;
-      }
+.telegram {
+  background: #229ED9;
+  margin: 5px;
+}
 
-      .products {
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-      }
+.instagram {
+  background: #292929;
+  margin: 5px;
+}
 
-      .photo {
-        height: 170px;
-      }
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+}
 
-      .catalog {
-        padding: 40px 4%;
-      }
-    }
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
 
-    @media (max-width: 420px) {
-      .products {
-        grid-template-columns: 1fr;
-      }
+  nav a {
+    margin: 0 10px;
+  }
 
-      .photo {
-        height: 240px;
-      }
-    }
-  </style>
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .photo {
+    height: 180px;
+  }
+
+  .catalog {
+    padding: 45px 4%;
+  }
+}
+
+@media (max-width: 420px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  .photo {
+    height: 240px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">SOCKS</div>
+<header>
+  <div class="logo">SOCKS</div>
+  <nav>
+    <a href="#catalog">Каталог</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
 
-    <nav>
-      <a href="#catalog">Каталог</a>
-      <a href="#contacts">Контакти</a>
-    </nav>
-  </header>
+<section class="hero">
+  <h1>SOCKS</h1>
+  <p>Комфорт у кожному кроці</p>
+  <a href="#catalog" class="btn">Переглянути каталог</a>
+</section>
 
-  <section class="hero">
-    <h1>SOCKS</h1>
-    <p>Комфорт у кожному кроці</p>
-    <a href="#catalog" class="button">Переглянути каталог</a>
-  </section>
+<section class="catalog" id="catalog">
 
-  <section class="catalog" id="catalog">
-    <h2>Наш каталог</h2>
+  <h2>Наш каталог</h2>
+  <p class="subtitle">Якість, комфорт та стиль на кожен день</p>
 
-    <div class="products">
+  <h3 class="category-title">Жіночі шкарпетки</h3>
 
-      <div class="product">
-        <div class="photo">Фото товару</div>
-        <h3>Назва моделі</h3>
-        <p>Склад: додайте склад<br>
-           Розмір: додайте розмір</p>
-        <div class="price">Ціна: ___ грн</div>
-        <a href="#contacts" class="button">Замовити</a>
-      </div>
+  <div class="products">
 
-      <div class="product">
-        <div class="photo">Фото товару</div>
-        <h3>Назва моделі</h3>
-        <p>Склад: додайте склад<br>
-           Розмір: додайте розмір</p>
-        <div class="price">Ціна: ___ грн</div>
-        <a href="#contacts" class="button">Замовити</a>
-      </div>
-<div class="product">
-        <div class="photo">Фото товару</div>
-        <h3>Назва моделі</h3>
-        <p>Склад: додайте склад<br>
-           Розмір: додайте розмір</p>
-        <div class="price">Ціна: ___ грн</div>
-        <a href="#contacts" class="button">Замовити</a>
-      </div>
+    <article class="product">
+      <div class="photo">Фото товару №1</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
 
-    </div>
-  </section>
+    <article class="product">
+      <div class="photo">Фото товару №2</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
 
-  <section class="contacts" id="contacts">
-    <h2>Замовлення та контакти</h2>
-    <p>Обирайте свої улюблені шкарпетки та пишіть нам</p>
+    <article class="product">
+      <div class="photo">Фото товару №3</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
 
-    <a href="https://t.me/" class="button">
-      Замовити в Telegram
-    </a>
-  </section>
+  </div>
 
-  <footer>
-    © 2026 SOCKS. Усі права захищені.
-  </footer>
+  <h3 class="category-title">Чоловічі шкарпетки</h3>
+
+  <div class="products">
+
+    <article class="product">
+      <div class="photo">Фото товару №4</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
+
+    <article class="product">
+      <div class="photo">Фото товару №5</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
+
+    <article class="product">
+      <div class="photo">Фото товару №6</div>
+      <h3>Назва моделі</h3>
+      <p>Склад: уточнюється<br>Розмір: уточнюється</p>
+      <div class="price">Ціна: уточнюється</div>
+      <a href="#contacts" class="btn">Замовити</a>
+    </article>
+
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <h2>Замовлення та контакти</h2>
+  <p>Обирайте свої улюблені шкарпетки та пишіть нам</p>
+
+  <a href="https://t.me/" class="btn telegram">
+    Замовити в Telegram
+  </a>
+
+  <a href="https://instagram.com/" class="btn instagram">
+    Наш Instagram
+  </a>
+</section>
+
+<footer>
+  © 2026 SOCKS. Усі права захищені.
+</footer>
 
 </body>
 </html>
