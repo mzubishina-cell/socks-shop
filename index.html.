@@ -217,19 +217,20 @@
            Розмір: додайте розмір</p>
         <div class="price">Ціна: ___ грн</div>
         <a href="#contacts" class="button">Замовити</a>
-      </div><div class="product">
+      </div>
+<div class="product">
         <div class="photo">Фото товару</div>
         <h3>Назва моделі</h3>
         <p>Склад: додайте склад<br>
            Розмір: додайте розмір</p>
-        <div
-
-class="price">Ціна: ___ грн</div>
+        <div class="price">Ціна: ___ грн</div>
         <a href="#contacts" class="button">Замовити</a>
       </div>
 
     </div>
-  </section><section class="contacts" id="contacts">
+  </section>
+
+  <section class="contacts" id="contacts">
     <h2>Замовлення та контакти</h2>
     <p>Обирайте свої улюблені шкарпетки та пишіть нам</p>
 
