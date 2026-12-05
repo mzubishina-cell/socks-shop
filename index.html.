@@ -1,1 +1,247 @@
+[05.12.2026 12:23] Marta Zubishina: <!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOCKS — магазин шкарпеток</title>
 
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf9f6;
+      color: #242424;
+    }
+
+    header {
+      padding: 25px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e8e5df;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 5px;
+    }
+
+    nav a {
+      color: #242424;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: #eee9e0;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      letter-spacing: 2px;
+    }
+
+    .hero p {
+      color: #666;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #242424;
+      color: white;
+      padding: 14px 28px;
+      text-decoration: none;
+      border-radius: 3px;
+      font-size: 14px;
+    }
+
+    .catalog {
+      padding: 60px 6%;
+    }
+
+    .catalog h2 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .product {
+      background: white;
+      padding: 15px;
+      border: 1px solid #eee;
+    }
+
+    .photo {
+      height: 250px;
+      background: #f0ede7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #999;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .product h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .product p {
+      color: #777;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .contacts {
+      text-align: center;
+      padding: 55px 20px;
+      background: #eee9e0;
+    }
+
+    .contacts h2 {
+      margin-bottom: 15px;
+    }
+
+    .contacts p {
+      margin-bottom: 25px;
+      color: #666;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      color: #888;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .products {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .photo {
+        height: 170px;
+      }
+
+      .catalog {
+        padding: 40px 4%;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">SOCKS</div>
+
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>SOCKS</h1>
+    <p>Комфорт у кожному кроці</p>
+    <a href="#catalog" class="button">Переглянути каталог</a>
+  </section>
+
+  <section class="catalog" id="catalog">
+    <h2>Наш каталог</h2>
+
+    <div class="products">
+
+      <div class="product">
+        <div class="photo">Фото товару</div>
+        <h3>Назва моделі</h3>
+        <p>Склад: додайте склад<br>
+           Розмір: додайте розмір</p>
+        <div class="price">Ціна: ___ грн</div>
+        <a href="#contacts" class="button">Замовити</a>
+      </div>
+
+      <div class="product">
+        <div class="photo">Фото товару</div>
+        <h3>Назва моделі</h3>
+        <p>Склад: додайте склад<br>
+           Розмір: додайте розмір</p>
+        <div class="price">Ціна: ___ грн</div>
+        <a href="#contacts" class="button">Замовити</a>
+      </div>
+[05.12.2026 12:23] Marta Zubishina: <div class="product">
+        <div class="photo">Фото товару</div>
+        <h3>Назва моделі</h3>
+        <p>Склад: додайте склад<br>
+           Розмір: додайте розмір</p>
+        <div class="price">Ціна: ___ грн</div>
+        <a href="#contacts" class="button">Замовити</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contacts" id="contacts">
+    <h2>Замовлення та контакти</h2>
+    <p>Обирайте свої улюблені шкарпетки та пишіть нам</p>
+
+    <a href="https://t.me/" class="button">
+      Замовити в Telegram
+    </a>
+  </section>
+
+  <footer>
+    © 2026 SOCKS. Усі права захищені.
+  </footer>
+
+</body>
+</html>
